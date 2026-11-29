@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Museで始める半ほったらかし懸賞生活</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1d2a42; background: #f8f8fc; font: 1rem/1.8 system-ui, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 48rem; width: calc(100% - 1.5rem); margin: 1rem auto 3rem; }
+    header, section { padding: clamp(1rem, 4vw, 2rem); border-radius: 1.2rem; }
+    header { color: #fff; background: #172442; }
+    .series { color: #ddd5ff; font-size: .875rem; font-weight: 600; }
+    h1 { font-size: clamp(1.7rem, 5.1vw, 2.65rem); line-height: 1.35; margin: .5rem 0 .8rem; text-wrap: balance; }
+    h2 { color: #172442; font-size: clamp(1.24rem, 3.5vw, 1.6rem); line-height: 1.45; margin: 0 0 .65rem; }
+    p, ul, ol { margin: 0; }
+    section { margin-top: 1rem; }
+    .instruction, .caution { background: #ece8fd; }
+    .report { background: #fff; }
+    .setup-link { margin-bottom: .75rem; }
+    .setup-link a { color: #4a3ca2; text-underline-offset: .18em; }
+    ul, ol { padding-inline-start: 1.2rem; margin-top: .7rem; }
+    .intro-grid { display: grid; gap: 1rem; align-items: start; }
+    .intro-grid img { display: block; width: 100%; height: auto; border-radius: .8rem; }
+    @media (min-width: 40rem) { .intro-grid { grid-template-columns: minmax(0, 1fr) 34%; } }
+    li + li { margin-top: .55rem; }
+    pre { font: inherit; font-size: .94rem; white-space: pre-wrap; overflow-wrap: anywhere; margin: .9rem 0 0; }
+    button { min-height: 2.75rem; padding: .55rem 1rem; color: #fff; background: #4a3ca2; border: 0; border-radius: .55rem; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #172442; outline-offset: 3px; }
+    #copy-status { margin-inline-start: .6rem; font-size: .89rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><p class="series">Muse 実践レシピ</p><h1>Museで始める半ほったらかし懸賞生活</h1><p>毎夜最大20件まで自動応募。止まったものだけ、朝に確認する</p></header>
+    <section class=""><h2>夜はMuseに任せ、朝は報告を見る</h2><div class="intro-grid"><p>毎夜02:30（日本時間）に、Museが募集中の懸賞を探し、主催者の公式Webフォームから1日最大20件まで応募します。朝に届くのは、当選連絡の有無、応募一覧（賞品・当選人数・締切）、朝の確認事項です。普段は一覧を見て、自分の操作が必要なものだけ対応します。</p><img src="muse-routine-clock.png" width="1536" height="1024" alt="時計の針を合わせるMuseのキャラクター"></div></section>
+    <section class="instruction"><h2>実際に渡している依頼文（共通化版）</h2><p class="setup-link"><a href="#email-setup">先にメールを準備する</a></p><button type="button" id="copy" hidden>依頼文をコピー</button><span id="copy-status" role="status"></span><pre id="prompt">懸賞の自動応募を1日分実行し、結果を報告してください。
+・応募者情報は、あらかじめ渡した専用ファイルの情報だけを使う。
+  報告書に住所・電話番号・生年月日は書かない
+・過去の台帳をすべて読み、応募済みには二度応募しない。
+  今日の台帳を作り、応募したもの・止めたものを追記する
+・懸賞サイトから新規・開催中を探し、主催者の公式フォームで
+  応募する。Webフォーム型のみ
+・優先：ギフト券など換金しやすいもの、ホテル宿泊券、
+  食品・お米・お肉、日用品・コスメ、無料サンプル、家電、
+  飲料・お酒、旅行券
+・除外：購入が必要なもの、SNSフォロー／リポスト・LINE追加が
+  必須のもの、有料プランが必要なもの、会員限定で自分が
+  会員でないもの
+・無料会員登録が必要なら専用メールアドレスで登録してよい。
+  有料登録はしない。パスワード設定や確認コードなど本人の
+  操作が要る場合は、無理に進めず「要確認」に回す
+・クイズの答えは公式情報で裏取りする。推測で答えない
+・賞品を1つ選ぶときは、当選人数 × 換金価値（期待値）が
+  一番大きいものを選ぶ。物品は換金目安を調べて出す
+・好みのアンケートは標準回答でよい。正確な事実は記録どおりに。
+  記録にない事実は作らない。読んでも買ってもいないものの
+  感想・体験談は書かない
+・送信完了は1日最大20件。条件に合うものが少なければ、
+  無理に埋めず不足を報告する
+・専用メールの受信箱を確認し、当選連絡があれば報告の先頭に書く</pre></section>
+    <section class="report"><h2>11月29日朝の報告例</h2><p>2026年11月29日朝時点で、<strong>累計30件の応募が完了。当選連絡はまだありません。</strong></p><ul><li><strong>応募一覧</strong>　その朝の報告は6件。Amazonギフトカード30,000円分（当選1名・締切12/25）、QUOカード5,000円分（締切11/30）などが並びました。</li><li><strong>朝の確認事項</strong>　認証が通らなかったものが1件、新しいパスワードの設定が必要なものが3件残りました。</li></ul></section>
+    <section class=""><h2>「半」ほったらかしにした理由</h2><p>認証が必要なら、自分で認証を通します。新しいパスワードが必要なら、自分で設定します。記録にない事実を聞かれたら、その場で自分が答えます。この3つが必要なところでMuseは止まり、朝の確認事項に回します。</p></section><section class="report" id="email-setup"><h2>Muse Mailで懸賞専用のアドレスを作る</h2><ol><li><strong>アドレスを発行する。</strong> Museのチャットで「Muse Mailのアドレスを作って」と頼みます。画面の案内に沿って発行し、末尾が @muse.ai のアドレスを控えます。</li><li><strong>受信画面を試す。</strong> 普段使っているメールから1通送り、Museのメール画面で件名を開きます。セミナー特典のような一覧を使うなら、Museに「受信メールを、更新ボタン付きの一覧で見られるスペースを作って」と頼みます。更新して件名を開くと、本文を確認できます。</li><li><strong>応募に使い、朝に確認する。</strong> 応募者情報の専用ファイルに、発行したアドレスを書きます。毎朝は報告の「当選連絡の有無」を見ます。当選連絡があれば、Museのメール画面で差出人・本文・期限を確認し、必要な返信や認証は自分で対応します。</li></ol></section><section class="caution"><h2>応募する前に</h2><p>この運用には、上のように人が対応する場面があります。主催者の応募規約に従い、自動応募が認められない懸賞には手動で応募してください。感想や体験談を作ったり、認証を回避したりすることはしません。</p></section>
+  </main>
+  <script>
+    const button = document.getElementById('copy');
+    const prompt = document.getElementById('prompt');
+    const status = document.getElementById('copy-status');
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(prompt.textContent);
+        status.textContent = 'コピーしました';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(prompt);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = '選択した依頼文をコピーしてください';
+      }
+    });
+  </script>
+</body>
+</html>
